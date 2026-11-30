@@ -170,3 +170,5 @@ After that, Claude handles everything automatically — downloads the voice note
 **Claude says WhatsApp not ready** — check that the daemon terminal shows `✅ WhatsApp ready`. If not, it's still loading or needs to be relinked.
 
 **Pairing code not showing** — make sure `WA_PAIR_NUMBER` is set correctly and the number is active on WhatsApp.
+
+To strip AI co-author and "Generated with/by" lines from your commit messages, enable the repo hook once with `git config core.hooksPath .githooks`.
